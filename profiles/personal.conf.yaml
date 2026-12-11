@@ -17,6 +17,7 @@ link:
   ~/.config/atuin: config/atuin
   ~/.config/fish: config/fish
   ~/.config/ghostty: config/ghostty
+  ~/.config/rex: config/rex
   ~/.config/git/config.base: config/git/config
   ~/.config/git/config: config/git/config.personal
   ~/.config/git/ignore: config/git/ignore
