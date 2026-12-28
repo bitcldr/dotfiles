@@ -2,4 +2,3 @@
 node = "latest"
 python = "latest"
 rust = "latest"
-go = "latest"
